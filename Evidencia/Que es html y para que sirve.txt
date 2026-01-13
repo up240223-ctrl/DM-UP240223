@@ -1,0 +1,27 @@
+Que es html y para que sirve?
+Es un lenguaje que en la mayoria de los casos se usa para darle contenido a nuestro proyecto, como tal para la estructurar de lo que creamos
+
+Cual es la diferencia entre html, css y javascript? En HTML, es solamente la estructura, el contenido que le vamos a otorgar a la pagina, en Css, se encarga en la esctructura, diseño y orden en todo su entorno, pero JavaScript se usa para añadir interactividad y funcionalidad
+
+Porque html no es un lenguaje de programacion? HTML es un lenguaje de estructura, no de programa
+
+
+HTML no se considera un lenguaje de programación porque es un lenguaje de marcado, DATOS; No tiene lógica condicional, Depende de otros lenguajes para la interactividad
+
+
+Cual es la estructura basica de un archivo de html? -- Que hace la etiqueta head y en la body
+La estructura básica de un archivo HTML incluye <!DOCTYPE html>, <html>, <head> y <body>, donde <head> contiene metadatos (título, estilos, scripts) no visibles, y <body> alberga todo el contenido visible como texto, imágenes y videos, funcionando como el cerebro y el cuerpo del documento, respectivamente. 
+
+Que es una etiqueta en html?, especifica e identifica cual es la etiqueta de cierre y apertura y cual es el contenido?
+Una etiqueta HTML es básicamente una parte del código (por ejemplo `<p>`) que le dice al navegador cómo debe organizar y mostrar el contenido de una página web. Normalmente tiene una etiqueta de apertura que indica dónde empieza, el contenido que va dentro, y una etiqueta de cierre que señala dónde termina.
+
+Que es un atributo en html y para que sirven? Un atributo HTML es información adicional dentro de una etiqueta este no es visible al usuario ejemplo el uso de src, class y id
+
+Que es el atributo class? Se usa para asignar uno o más nombres de clase a elementos, permitiendo agruparlos para aplicar estilos CSS o manipularlos con JavaScript, este nos ayuda a dividir nuestras estructura sin modificar y afectar a otro 
+
+Que es atributo id? Donde le otorgamos un valor a algo identificandolo como ID una asignacion no reptitiva y unica se utiliza para nombrar un elemento específico dentro de un contexto determinado, como un documento HTML o una base de datos
+
+Como se escribe un atributo, pon un ejemplo y la estructura
+
+<img src="imagen.jpg" alt="Descripción de la imagen"> en "Descripción de la imagen" aqui se coloca una manera descrptiva de lo que es pero en la mayoria de los caso por profecionalismo+ no se pone nd
+
